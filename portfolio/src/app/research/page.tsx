@@ -82,7 +82,7 @@ const RESEARCH = [
     date: '2025',
     description:
       'Develops the mathematical foundation of the LWE problem — the basis of CRYSTALS-Kyber and modern post-quantum cryptosystems — through linear algebra, modular arithmetic, and lattice geometry. Shows how deliberately adding noise transforms a solvable algebra problem into a computationally hard geometric one that scales to hundreds of dimensions.',
-    pdf: '/LWE-Paper.pdf',
+    pdf: '/LWE-Paper-MATH-300.pdf',
     button: 'Read Paper',
   },
   {
